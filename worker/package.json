@@ -1,0 +1,11 @@
+{
+  "name": "watch-ledger-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "watch": "node watch.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0"
+  }
+}

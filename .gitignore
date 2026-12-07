@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# local watch ledger (private data, never commit)
+web/data/*.jsonl
+web/data/shots/
+worker/shots/
+
+.env
+.env*.local
