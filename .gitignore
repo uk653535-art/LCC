@@ -3,6 +3,9 @@ node_modules/
 out/
 *.tsbuildinfo
 
+# scroll-hero: source clip + raw extract are regenerable, only public/hero ships
+scroll-hero/demo/
+
 # local watch ledger (private data, never commit)
 web/data/*.jsonl
 web/data/shots/

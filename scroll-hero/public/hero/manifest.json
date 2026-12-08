@@ -1,0 +1,10 @@
+{
+  "count": 150,
+  "poster": "f_0001.jpg",
+  "pattern": "f_{i:04d}.jpg",
+  "width": 1280,
+  "fps": 18.75,
+  "span_seconds": 8.0,
+  "source": "hero.mp4",
+  "jpeg_quality": 82
+}
